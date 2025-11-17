@@ -1,0 +1,31 @@
+nohup: ignoring input
+/home/xeeshan/anaconda3/lib/python3.13/site-packages/sklearn/base.py:380: InconsistentVersionWarning: Trying to unpickle estimator StandardScaler from version 1.7.2 when using version 1.6.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/xeeshan/anaconda3/lib/python3.13/site-packages/sklearn/base.py:380: InconsistentVersionWarning: Trying to unpickle estimator ColumnTransformer from version 1.7.2 when using version 1.6.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/xeeshan/anaconda3/lib/python3.13/site-packages/sklearn/base.py:380: InconsistentVersionWarning: Trying to unpickle estimator DecisionTreeRegressor from version 1.7.2 when using version 1.6.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/xeeshan/anaconda3/lib/python3.13/site-packages/sklearn/base.py:380: InconsistentVersionWarning: Trying to unpickle estimator RandomForestRegressor from version 1.7.2 when using version 1.6.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/xeeshan/anaconda3/lib/python3.13/site-packages/sklearn/base.py:380: InconsistentVersionWarning: Trying to unpickle estimator Pipeline from version 1.7.2 when using version 1.6.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+ * Serving Flask app 'serve_flask'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8081
+ * Running on http://192.168.100.179:8081
+Press CTRL+C to quit
+127.0.0.1 - - [16/Nov/2025 11:29:57] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [16/Nov/2025 11:29:59] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [16/Nov/2025 11:29:59] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [16/Nov/2025 11:30:07] "POST /predict HTTP/1.1" 200 -
+127.0.0.1 - - [16/Nov/2025 11:30:15] "POST /predict HTTP/1.1" 200 -
+127.0.0.1 - - [16/Nov/2025 11:36:12] "POST /predict HTTP/1.1" 200 -
+127.0.0.1 - - [16/Nov/2025 11:36:12] "POST /predict HTTP/1.1" 200 -
+127.0.0.1 - - [16/Nov/2025 11:36:16] "POST /predict HTTP/1.1" 200 -
